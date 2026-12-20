@@ -2,7 +2,7 @@ namespace nn_norm;
 
 import std;
 import math;
-import .internal.core;
+import .internal.nn_norm_core;
 
 struct LayerNormOut {
     ok:       bool    = false,
@@ -24,7 +24,7 @@ fn normalize(x: const f64[:], gamma: f64, beta: f64, eps: f64) -> LayerNormOut {
     }
     var m = 0.0;
     var v = 0.0;
-    core::mean_and_var(x, n, m, v);
+    nn_norm_core::mean_and_var(x, n, m, v);
     let inv = 1.0 / sqrt(v + eps);
     var out = LayerNormOut { ok: true, rc: 0, n: n, .. };
     var om = 0.0;
