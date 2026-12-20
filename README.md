@@ -1,6 +1,6 @@
 # k-nn-norm
 
-K1709 · 特征归一化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1709 · 特征归一化 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 带仿射缩放与平移的层归一化（LayerNorm）算子，校验正 eps 与维度，保证归一化后零均值近似单位方差。
 
@@ -11,7 +11,7 @@ K1709 · 特征归一化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_norm;`：
 
 ```sh
-k add kense-labs/k-nn-norm --version "^0.1.0"
+k add kense-labs/k-nn-norm --version "^0.1.1"
 k lock
 k audit
 ```
