@@ -12,12 +12,12 @@ struct LayerNormOut {
     data:     f64[16] = [0.0; 16],
 }
 
-fn norm_diagnostic(rc: i64) -> const u8[:] {
+inline fn norm_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid feature length (1..16) or non-positive eps";
 }
 
-fn normalize(x: const f64[:], gamma: f64, beta: f64, eps: f64) -> LayerNormOut {
+inline fn normalize(x: const f64[:], gamma: f64, beta: f64, eps: f64) -> LayerNormOut {
     let n = x.len;
     if n < 1 || n > 16 || eps <= 0.0 {
         return LayerNormOut { ok: false, rc: 1, .. };

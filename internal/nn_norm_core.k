@@ -3,7 +3,7 @@ namespace nn_norm_core;
 import std;
 import math;
 
-fn mean_and_var(x: const f64[:], n: i64, out_m: f64&, out_v: f64&) {
+inline fn mean_and_var(x: const f64[:], n: i64, out_m: f64&, out_v: f64&) {
     var m = 0.0;
     for i in 0..n { m += x[i]; }
     m /= (n * 1.0);
